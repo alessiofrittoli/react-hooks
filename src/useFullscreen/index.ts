@@ -1,4 +1,5 @@
 import { Fullscreen, type FullscreenParams } from '@alessiofrittoli/web-utils/fullscreen'
+import type { Omit } from '@alessiofrittoli/type-utils'
 import { useEffect, useMemo, useState } from 'react'
 
 export interface UseFullscreenParams extends Omit<FullscreenParams, 'init' | 'target' | 'fallbackTarget'> {

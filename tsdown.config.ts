@@ -3,4 +3,7 @@ import { resolve } from 'path'
 
 export default tsdownConfig(() => ({
 	tsconfig: resolve(process.cwd(), 'tsconfig.build.json'),
+	deps: {
+		onlyBundle: ['@alessiofrittoli/type-utils'],
+	},
 }))
