@@ -1,4 +1,4 @@
-import { portraitMediaQuery } from '@alessiofrittoli/web-utils'
+import { portraitMediaQuery } from '@alessiofrittoli/web-utils/device'
 import { useMediaQuery } from '@/browser-api/useMediaQuery'
 
 /**
