@@ -24,8 +24,8 @@ importers:
         specifier: ^2.2.0
         version: 2.2.0(@alessiofrittoli/chain-functions@2.8.0)(@alessiofrittoli/node-scripts@4.2.0(@alessiofrittoli/tsconfig@1.1.0(typescript@6.0.3))(@alessiofrittoli/typed-map@1.1.0))
       '@alessiofrittoli/web-utils':
-        specifier: ^3.3.0
-        version: 3.3.0(@alessiofrittoli/date-utils@4.3.0(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/type-utils@2.2.0(@alessiofrittoli/chain-functions@2.8.0)(@alessiofrittoli/node-scripts@4.2.0(@alessiofrittoli/tsconfig@1.1.0(typescript@6.0.3))(@alessiofrittoli/typed-map@1.1.0))))(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/typed-map@1.1.0)
+        specifier: ^3.5.0
+        version: 3.5.0(@alessiofrittoli/date-utils@4.3.0(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/type-utils@2.2.0(@alessiofrittoli/chain-functions@2.8.0)(@alessiofrittoli/node-scripts@4.2.0(@alessiofrittoli/tsconfig@1.1.0(typescript@6.0.3))(@alessiofrittoli/typed-map@1.1.0))))(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/typed-map@1.1.0)
       '@eslint/compat':
         specifier: ^2.1.1
         version: 2.1.1(eslint@10.14.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -218,8 +218,8 @@ packages:
     resolution: {integrity: sha512-3gpQmuRCliX/i+5JcuXQor/bLeOzWSosjGjxtAEvp7ZTZGRjiofdSU6xTtDX60JLM2FRhqNA96/AflKWxQ7YNw==}
     engines: {node: '>=24.15.0', pnpm: '>=11.27.1'}
 
-  '@alessiofrittoli/web-utils@3.3.0':
-    resolution: {integrity: sha512-bcC2Ilxvb8XR2crmizRhojajqcQm3LUtM2Rb89CbeYnducHB2EzIjiVchS2XYIQA2r8lbFf6RjF7Z2hkhHcDPg==}
+  '@alessiofrittoli/web-utils@3.5.0':
+    resolution: {integrity: sha512-TCrUm/wXvjBdvNUnQDVu3Iaeq8To9+iwz9uMXWw6ta4X8BDNSvB0JX+pRduY00bQDVv4DcyDgwQcz2c1pnhN+g==}
     engines: {node: '>=24.15.0', pnpm: '>=11.27.1'}
     peerDependencies:
       '@alessiofrittoli/console': ^1.1.0
@@ -230,6 +230,7 @@ packages:
       '@alessiofrittoli/math-utils': ^3.0.1
       '@alessiofrittoli/typed-map': ^1.1.0
       '@alessiofrittoli/url-utils': ^4.2.0
+      ua-parser-js: ^2.0.11
     peerDependenciesMeta:
       '@alessiofrittoli/console':
         optional: true
@@ -246,6 +247,8 @@ packages:
       '@alessiofrittoli/typed-map':
         optional: true
       '@alessiofrittoli/url-utils':
+        optional: true
+      ua-parser-js:
         optional: true
 
   '@asamuzakjp/css-color@7.2.0':
@@ -2589,7 +2592,7 @@ snapshots:
 
   '@alessiofrittoli/typed-map@1.1.0': {}
 
-  '@alessiofrittoli/web-utils@3.3.0(@alessiofrittoli/date-utils@4.3.0(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/type-utils@2.2.0(@alessiofrittoli/chain-functions@2.8.0)(@alessiofrittoli/node-scripts@4.2.0(@alessiofrittoli/tsconfig@1.1.0(typescript@6.0.3))(@alessiofrittoli/typed-map@1.1.0))))(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/typed-map@1.1.0)':
+  '@alessiofrittoli/web-utils@3.5.0(@alessiofrittoli/date-utils@4.3.0(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/type-utils@2.2.0(@alessiofrittoli/chain-functions@2.8.0)(@alessiofrittoli/node-scripts@4.2.0(@alessiofrittoli/tsconfig@1.1.0(typescript@6.0.3))(@alessiofrittoli/typed-map@1.1.0))))(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/typed-map@1.1.0)':
     optionalDependencies:
       '@alessiofrittoli/date-utils': 4.3.0(@alessiofrittoli/math-utils@3.0.1(@alessiofrittoli/typed-map@1.1.0))(@alessiofrittoli/type-utils@2.2.0(@alessiofrittoli/chain-functions@2.8.0)(@alessiofrittoli/node-scripts@4.2.0(@alessiofrittoli/tsconfig@1.1.0(typescript@6.0.3))(@alessiofrittoli/typed-map@1.1.0)))
       '@alessiofrittoli/math-utils': 3.0.1(@alessiofrittoli/typed-map@1.1.0)

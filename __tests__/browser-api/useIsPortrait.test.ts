@@ -1,5 +1,5 @@
 import { useMediaQuery as _useMediaQuery, type UseMediaQueryStateOptions } from '@/browser-api/useMediaQuery'
-import { portraitMediaQuery } from '@alessiofrittoli/web-utils'
+import { portraitMediaQuery } from '@alessiofrittoli/web-utils/device'
 import { describe, expect, it, vi, type Mock } from 'vitest'
 import { useIsPortrait } from '@/browser-api/useIsPortrait'
 import { renderHook } from '@testing-library/react'
